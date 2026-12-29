@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Deadline",
+  "description": "Ứng dụng quản lý hạn nộp bài tập cho sinh viên, lưu trữ cục bộ bằng Room, giao diện tiếng Việt, hỗ trợ chế độ sáng và tối.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

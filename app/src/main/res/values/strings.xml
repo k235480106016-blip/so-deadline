@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Sổ Deadline</string>
+
+    <!-- Bộ lọc -->
+    <string name="filter_pending">Chưa xong</string>
+    <string name="filter_completed">Đã xong</string>
+    <string name="filter_all">Tất cả</string>
+
+    <!-- Tóm tắt mức độ gấp -->
+    <string name="summary_urgent">Gấp / Quá hạn</string>
+    <string name="summary_soon">Dưới 3 ngày</string>
+    <string name="summary_safe">Còn lâu</string>
+
+    <!-- Màn hình chính -->
+    <string name="action_add_deadline">Thêm bài tập</string>
+    <string name="action_add_first">Thêm bài đầu tiên</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_save">Lưu bài tập</string>
+    <string name="action_update">Cập nhật</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_confirm_time">Xác nhận</string>
+    <string name="action_mark_done">Đánh dấu đã hoàn thành</string>
+
+    <!-- Trạng thái trống -->
+    <string name="empty_all_title">Chưa có bài tập nào</string>
+    <string name="empty_all_subtitle">Nhấn nút \"+\" ở góc dưới bên phải để thêm bài tập đầu tiên và theo dõi hạn nộp dễ dàng hơn.</string>
+    <string name="empty_pending_title">Hoàn thành hết rồi!</string>
+    <string name="empty_pending_subtitle">Bạn không còn bài tập nào chưa xong. Hãy nghỉ ngơi hoặc thêm bài mới khi có hạn nộp mới.</string>
+    <string name="empty_completed_title">Chưa có bài nào đã xong</string>
+    <string name="empty_completed_subtitle">Đánh dấu ô tích bên cạnh mỗi bài tập để chuyển vào danh sách đã hoàn thành.</string>
+    <string name="cd_empty_illustration">Minh họa sổ ghi chú bài tập</string>
+
+    <!-- Trạng thái thời gian -->
+    <string name="status_completed">Đã hoàn thành</string>
+    <string name="status_overdue_prefix">Quá hạn</string>
+    <string name="status_remaining_prefix">Còn</string>
+    <string name="status_due_now">Đã đến hạn nộp</string>
+
+    <!-- Màn hình thêm / sửa -->
+    <string name="title_add_screen">Thêm bài tập</string>
+    <string name="title_edit_screen">Sửa bài tập</string>
+    <string name="label_assignment_title">Tên bài tập *</string>
+    <string name="placeholder_assignment_title">Ví dụ: Báo cáo bài tập lớn Chương 3</string>
+    <string name="error_title_required">Vui lòng nhập tên bài tập</string>
+    <string name="label_subject">Môn học</string>
+    <string name="placeholder_subject">Ví dụ: Lập trình Android</string>
+    <string name="label_recent_subjects">Môn đã dùng</string>
+    <string name="label_due_date">Ngày hạn nộp</string>
+    <string name="label_due_time">Giờ hạn nộp</string>
+    <string name="label_preview_card">Xem trước cảnh báo hạn nộp</string>
+    <string name="label_delete_assignment">Xóa bài tập này</string>
+    <string name="label_completed_toggle">Đã hoàn thành bài tập</string>
+    <string name="label_completed_toggle_hint">Bật nếu bạn đã nộp bài xong</string>
+    <string name="title_pick_date">Chọn ngày hạn nộp</string>
+    <string name="title_pick_time">Chọn giờ hạn nộp</string>
+
+    <!-- Hộp thoại xóa -->
+    <string name="dialog_delete_title">Xóa bài tập?</string>
+    <string name="dialog_delete_message">Bạn có chắc muốn xóa \"%1$s\" không? Hành động này không thể hoàn tác.</string>
+
+    <!-- Thông báo Snackbar -->
+    <string name="msg_added">Đã thêm bài tập mới</string>
+    <string name="msg_updated">Đã cập nhật bài tập</string>
+    <string name="msg_deleted">Đã xóa bài tập</string>
+    <string name="msg_marked_done">Đã đánh dấu hoàn thành</string>
+    <string name="msg_marked_pending">Đã chuyển về chưa xong</string>
+
+    <!-- Accessibility -->
+    <string name="cd_toggle_complete">Đánh dấu hoàn thành %1$s</string>
+    <string name="cd_toggle_incomplete">Bỏ đánh dấu hoàn thành %1$s</string>
+    <string name="cd_delete_assignment">Xóa bài tập %1$s</string>
+</resources>
