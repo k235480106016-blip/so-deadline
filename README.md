@@ -1,3 +1,11 @@
+# Bài tập số 2: Vibe coding ứng dụng Android với AI Studio
+
+## Tác giả
+
+- **Họ và tên**: Hoàng Đình Điệp
+- **Mã sinh viên**: K235480106016
+- **Lớp**: K59KTP
+
 # Sổ Deadline
 
 **Sổ Deadline** là ứng dụng Android native được phát triển bằng **Kotlin**, **Jetpack Compose (Material 3)** và **Room**, giúp sinh viên quản lý hạn nộp bài tập một cách trực quan, gọn nhẹ và hoạt động hoàn toàn ngoại tuyến.
@@ -83,9 +91,5 @@ app/src/main/java/com/example/
 5. Nhấn **Run (▶)** để biên dịch và cài đặt ứng dụng.
 
 ---
-
-## Tác giả
-
-- **Họ và tên**: Hoàng Đình Điệp
-- **Mã sinh viên**: K235480106016
-- **Lớp**: K59KTP
+## Nhật ký thực hiện
+Xem tại [nhatky.md](nhatky.md).
