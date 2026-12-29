@@ -94,7 +94,7 @@ Công cụ: Android Studio Rabbit 3. Lần build đầu bị lỗi thiếu `debu
 <img src="images/04-android-studio-build.png" width="600">
 
 ## Bước 4. Chạy thử trên máy ảo
-Do không có điện thoại Android thật, tôi dùng Android Emulator: mở Device Manager, tạo máy ảo, bấm Run.
+Do không có điện thoại Android thật, tôi dùng Android Emulator: tôi dùng máy ảo có sẵn trong Android Studio và bấm Run.
 
 Máy ảo: Medium Phone, API 37.0
 
